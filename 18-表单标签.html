@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>html5</title>
+  </head>
+  <body>
+    表单容器，用于包裹表单元素，提交表单数据
+    <form action=""></form>
+    <!-- 1.单行文本框和密码框 -->
+     <ul>
+      <li>
+        <!-- type属性：用于指定输入框的类型，有text(单行文本框)、password(密码框)、radio(单选框)、checkbox(复选框)、button(自定义按钮)等 -->
+        <!-- placeholder属性：用于提示用户输入 -->
+        <!-- name属性：用于提交表单数据到后端时，标识该表单元素的名称 -->
+        <!-- maxlength属性：用于设置最大输入长度 -->
+        <!-- accesskey属性：用于设置快捷键 -->
+        <!-- autocomplete属性：用于关闭自动完成功能 目的是不记录用户输入的历史记录 -->
+        <label for="username">账号：</label>
+        <input type="text" placeholder="请输入账号" name="username" accesskey="s" autocomplete="off" id="username">
+      </li>
+      <li>
+        <label for="password">密码：</label>
+        <input type="password" placeholder="请输入密码" name="password" maxlength="6" id="password">
+      </li>
+      <!-- 2.单选框和复选框和文件域 -->
+       <li>
+        性别：
+        <!-- name属性：用于将单选框和复选框分组 在界面只能选择一个 -->
+         <!-- value属性：用于提交表单数据到后端 -->
+          <!-- checked属性：用于默认选中，如果有多个checked属性，只有最后一个生效！ -->
+           <!-- label1：表单+id，label+for用于关联单选框和复选框，点击标签也可以选择该单选框或复选框 -->
+        <input type="radio" name="gender" value="0" checked id="nv">
+        <label for="nv">女</label>
+        <input type="radio" name="gender" value="1" id="nan">
+        <label for="nan">男</label>
+       </li>
+       <li>
+        爱好：
+        <!-- label2:直接把需要关联的标签和表单元素放在label标签中 -->
+        <label><input type="checkbox" name="hobby" value="0" checked>足球</label>
+        <label><input type="checkbox" name="hobby" value="1">篮球</label>
+        <label><input type="checkbox" name="hobby" value="2">跑步</label>
+       </li>
+       <li>
+        <!-- multiple属性：用于选择多个文件 -->
+        <!-- accept属性：用于指定文件类型 -->
+        头像：
+        <input type="file" name="file" multiple accept="">
+       </li>
+       <li>
+        留言：
+        <textarea name="message" cols="30" rows="10" placeholder="请输入留言"></textarea>
+       </li>
+       <li>
+        城市：
+        <!-- 下拉列表：select当容器装option-->
+        <select name="city" id="">
+          <option value="0">北京</option>
+          <option value="1" selected>上海</option>
+          <option value="2">广州</option>
+        </select>
+       </li>
+       <li>
+        <!-- disabled属性：用于禁用按钮，用户不能点击按钮 -->
+        <button disabled>登录</button>
+       </li>
+     </ul>
+  </form>
+  </body>
+    
+   
